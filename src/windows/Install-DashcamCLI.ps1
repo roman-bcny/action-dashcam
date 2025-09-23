@@ -7,7 +7,7 @@ $global:ErrorActionPreference = "Stop"
 $global:ProgressPreference = "SilentlyContinue"
 Set-StrictMode -Version Latest
 
-$Package = "roman-bcny/dashcam-cli#upd"
+$Package = "roman-bcny/dashcam-cli"
 Write-Host "Installing Dashcam CLI from $Package..."
 
 cmd /c npm install --location=global $Package
